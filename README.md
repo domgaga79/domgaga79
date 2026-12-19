@@ -27,6 +27,8 @@ Seis destaques técnicos que demonstram minha atuação em engenharia de softwar
 | **Order Management API** | Gestão transacional de pedidos e estoque, autenticação e autorização | Laravel, Sanctum, OpenAPI, testes e CI | [GitHub](https://github.com/domgaga79/order-management-api) |
 | **FlowDesk** | Plataforma de operações e gestão empresarial | Angular, ASP.NET Core, PostgreSQL, Docker, JWT/RBAC | [GitHub](https://github.com/domgaga79/flowdesk) |
 
+**Projeto técnico complementar:** [Order Management .NET + Angular](https://github.com/domgaga79/order-management-dotnet-angular) — API REST, EF Core, PostgreSQL, transações de estoque e Testcontainers.
+
 ### Gestão imobiliária e regularização fundiária
 
 | Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
@@ -64,6 +66,16 @@ Capturas de interfaces em ambientes demonstrativos, já documentadas nos reposit
 | **Bacuri PDV Offline — frente de caixa** | **Bacuri Agenda — calendário semanal** |
 |---|---|
 | [![Bacuri PDV Offline — frente de caixa](https://raw.githubusercontent.com/domgaga79/pdv-offline/main/assets/img/frente-de-caixa.png)](https://github.com/domgaga79/pdv-offline) | [![Bacuri Agenda — calendário semanal](https://raw.githubusercontent.com/domgaga79/agenda-app/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/agenda-app) |
+
+| **FlowDesk — auditoria de estoque** | **Order Management .NET — cadastro de produtos** |
+|---|---|
+| [![Auditoria de estoque do FlowDesk](https://raw.githubusercontent.com/domgaga79/flowdesk/main/docs/screenshots/inventory.png)](https://github.com/domgaga79/flowdesk) | [![Cadastro de produtos no Order Management](https://raw.githubusercontent.com/domgaga79/order-management-dotnet-angular/main/docs/screenshots/03-products.png)](https://github.com/domgaga79/order-management-dotnet-angular) |
+
+| **Orçamentaria Express — painel de oficinas** | **SAC — catálogo imobiliário demonstrativo** |
+|---|---|
+| [![Painel de orçamentos demonstrativo](https://raw.githubusercontent.com/domgaga79/mecanica/main/docs/screenshots/painel.png)](https://github.com/domgaga79/mecanica) | [![Catálogo de imóveis fictícios](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/catalogo-sac.png)](https://github.com/domgaga79/sac-gestao-imobiliaria) |
+
+[Mais capturas de engenharia](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia#galeria-técnica) · [Galeria de sistemas](https://github.com/domgaga79/bacuri-sistemas/tree/main/sistemas#galeria-de-sistemas)
 
 ---
 
