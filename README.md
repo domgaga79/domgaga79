@@ -51,6 +51,21 @@ Seis destaques técnicos que demonstram minha atuação em engenharia de softwar
 
 [**Explorar todos os sistemas e sites da Bacuri Digital**](https://github.com/domgaga79/bacuri-sistemas)
 
+## Qualidade de software e automação
+
+O portfólio inclui verificações automatizadas com GitHub Actions, desde sintaxe e builds até testes de regras de negócio e integração. Evidências de execuções aprovadas:
+
+| Projeto | Validação automatizada |
+|---|---|
+| [AgroSonar](https://github.com/domgaga79/agrosonar/actions/runs/50427962118) | 15 testes Flutter, build web e análise estática |
+| [Condominaria Express](https://github.com/domgaga79/condominaria/actions/runs/50428067979) | Build API e portal, Prisma e ESLint |
+| [Bacuri Agenda](https://github.com/domgaga79/agenda-app/actions/runs/50427362056) | 154 testes PHPUnit, 1.247 assertions |
+| [Rede Express](https://github.com/domgaga79/rede-express/actions/runs/50427081987) | Lint e cinco testes isolados |
+| [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50426102839) · [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899) | Testes HTTP, banco de teste e pacote cPanel |
+| [NestJS Backend](https://github.com/domgaga79/nestJS-backend/actions/runs/50428142138) | 8 suítes, 9 testes Jest, build e Prisma |
+
+[Inventário de qualidade e evidências de CI](https://github.com/domgaga79/bacuri-sistemas/blob/main/engenharia/QUALIDADE.md) — 46 repositórios públicos analisados com workflows versionados, incluindo a automação deste perfil. O escopo varia conforme o projeto; aprovação no CI não substitui a homologação funcional.
+
 ## Projetos em imagens
 
 Capturas de interfaces em ambientes demonstrativos, já documentadas nos repositórios. Clique nas imagens para conhecer os projetos.
