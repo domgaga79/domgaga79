@@ -94,6 +94,10 @@ Capturas de interfaces em ambientes demonstrativos, já documentadas nos reposit
 |---|---|
 | [![Academia Express — relatórios](https://raw.githubusercontent.com/domgaga79/academia-express/main/docs/screenshots/relatorios.jpg)](https://github.com/domgaga79/academia-express#telas-do-sistema) | [![Salonaria — agenda](https://raw.githubusercontent.com/domgaga79/salonaria/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/salonaria#telas-do-sistema) |
 
+| **ASC — etapas do Legaliza** | **SAC — etapas do Legaliza** |
+|---|---|
+| [![ASC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/asc-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/asc-gestao-imobiliaria#capturas-de-tela) | [![SAC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/sac-gestao-imobiliaria#capturas-de-tela) |
+
 [Mais capturas de engenharia](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia#galeria-técnica) · [Galeria de sistemas](https://github.com/domgaga79/bacuri-sistemas/tree/main/sistemas#galeria-de-sistemas)
 
 ---
