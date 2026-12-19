@@ -90,6 +90,10 @@ Capturas de interfaces em ambientes demonstrativos, já documentadas nos reposit
 |---|---|
 | [![Painel de orçamentos demonstrativo](https://raw.githubusercontent.com/domgaga79/mecanica/main/docs/screenshots/painel.png)](https://github.com/domgaga79/mecanica) | [![Catálogo de imóveis fictícios](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/catalogo-sac.png)](https://github.com/domgaga79/sac-gestao-imobiliaria) |
 
+| **Academia Express — relatórios** | **Salonaria — agenda** |
+|---|---|
+| [![Academia Express — relatórios](https://raw.githubusercontent.com/domgaga79/academia-express/main/docs/screenshots/relatorios.jpg)](https://github.com/domgaga79/academia-express#telas-do-sistema) | [![Salonaria — agenda](https://raw.githubusercontent.com/domgaga79/salonaria/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/salonaria#telas-do-sistema) |
+
 [Mais capturas de engenharia](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia#galeria-técnica) · [Galeria de sistemas](https://github.com/domgaga79/bacuri-sistemas/tree/main/sistemas#galeria-de-sistemas)
 
 ---
