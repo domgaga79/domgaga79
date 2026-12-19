@@ -13,14 +13,34 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 - [Catálogo de sistemas e projetos](https://github.com/domgaga79/bacuri-sistemas) — índice por categoria, com links para os repositórios e subdomínios.
 - [Site institucional e portfólio](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site).
 
-## Projetos em destaque
+## Projetos principais
 
-- [Condominaria](https://github.com/domgaga79/condominaria) · Gestão de condomínios.
-- [Comandaria](https://github.com/domgaga79/comandaria) · Gestão de comandas, pedidos e atendimento.
-- [Mecânica](https://github.com/domgaga79/mecanica) · Gestão de oficinas e serviços.
-- [Agenda App](https://github.com/domgaga79/agenda-app) · Sistema de agenda.
-- [Order Management API](https://github.com/domgaga79/order-management-api) · API de gestão de pedidos.
-- [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) · Linha do tempo de cuidados infantis.
+Seleção de projetos próprios e soluções da **Bacuri Digital**, organizada para apresentar diferentes competências técnicas e contextos de negócio.
+
+| Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
+|---|---|---|---|
+| **AgroSonar** | Descoberta de ofertas agrícolas por localização e cotação logística | Flutter, Dart, integração REST | [GitHub](https://github.com/domgaga79/agrosonar) · [Web](https://agrosonar.site) |
+| **DevFlow** | Análise automatizada de pull requests, avaliação de risco e políticas de engenharia | Angular, NestJS, Prisma, PostgreSQL, n8n, Docker | [GitHub](https://github.com/domgaga79/devflow-n8n) |
+| **Rede Express** | CRM, orçamentos, vendas e gestão de operações de redes de proteção | PHP, MySQL/MariaDB, SaaS multitenant | [GitHub](https://github.com/domgaga79/rede-express) · [Apresentação](https://rede.bacuridigital.com/landing-page.php) |
+| **Condominaria Express** | Administração de condomínios e portal do morador | React, Vite, NestJS, Prisma | [GitHub](https://github.com/domgaga79/condominaria) · [Portal](https://condominaria.bacuridigital.com/portal) |
+| **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Site](https://sac.bacuridigital.com) |
+| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Sistema](https://asc.bacuridigital.com/sistema) |
+| **Order Management API** | Gestão transacional de pedidos e estoque, autenticação e autorização | Laravel, Sanctum, OpenAPI, testes e CI | [GitHub](https://github.com/domgaga79/order-management-api) |
+| **FlowDesk** | Plataforma de operações e gestão empresarial | Angular, ASP.NET Core, PostgreSQL, Docker, JWT/RBAC | [GitHub](https://github.com/domgaga79/flowdesk) |
+
+### Outras soluções em destaque
+
+| Projeto | Aplicação | Acesso |
+|---|---|---|
+| **Comandaria Express** | Comandas, pedidos via QR Code, cozinha e caixa | [GitHub](https://github.com/domgaga79/comandaria) · [Site](https://comandaria.bacuridigital.com) |
+| **Orçamentaria Express — Mecânica** | Orçamentos, propostas em PDF e aprovação eletrônica para oficinas | [GitHub](https://github.com/domgaga79/mecanica) · [Apresentação](https://mecanica.bacuridigital.com/landing-page.php) |
+| **Bacuri Agenda** | Agendamento, clientes, serviços e histórico de atendimentos | [GitHub](https://github.com/domgaga79/agenda-app) · [Site](https://agenda.bacuridigital.com) |
+| **ChildCareTimeline** | Linha do tempo e distribuição do tempo de cuidados infantis | [GitHub](https://github.com/domgaga79/ChildCareTimeline) |
+| **Bacuri Labs** | Estudos, utilitários e projetos experimentais organizados em pastas | [GitHub](https://github.com/domgaga79/bacuri-labs) |
+
+> Os repositórios possuem diferentes estágios de desenvolvimento, homologação ou publicação. Consulte o README de cada projeto para detalhes de funcionalidades, testes e instalação.
+
+[**Explorar todos os sistemas e sites da Bacuri Digital**](https://github.com/domgaga79/bacuri-sistemas)
 
 ---
 
