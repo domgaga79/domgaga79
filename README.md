@@ -36,11 +36,28 @@ Seleção de projetos próprios e soluções da **Bacuri Digital**, organizada p
 | **Orçamentaria Express — Mecânica** | Orçamentos, propostas em PDF e aprovação eletrônica para oficinas | [GitHub](https://github.com/domgaga79/mecanica) · [Apresentação](https://mecanica.bacuridigital.com/landing-page.php) |
 | **Bacuri Agenda** | Agendamento, clientes, serviços e histórico de atendimentos | [GitHub](https://github.com/domgaga79/agenda-app) · [Site](https://agenda.bacuridigital.com) |
 | **ChildCareTimeline** | Linha do tempo e distribuição do tempo de cuidados infantis | [GitHub](https://github.com/domgaga79/ChildCareTimeline) |
+| **Bacuri PDV Offline** | Frente de caixa, estoque, vendas e comprovantes | [GitHub](https://github.com/domgaga79/pdv-offline) · [Apresentação](https://pdv.bacuridigital.com) |
 | **Bacuri Labs** | Estudos, utilitários e projetos experimentais organizados em pastas | [GitHub](https://github.com/domgaga79/bacuri-labs) |
 
 > Os repositórios possuem diferentes estágios de desenvolvimento, homologação ou publicação. Consulte o README de cada projeto para detalhes de funcionalidades, testes e instalação.
 
 [**Explorar todos os sistemas e sites da Bacuri Digital**](https://github.com/domgaga79/bacuri-sistemas)
+
+## Projetos em imagens
+
+Capturas de interfaces em ambientes demonstrativos, já documentadas nos repositórios. Clique nas imagens para conhecer os projetos.
+
+| **DevFlow — engenharia e automação** | **Rede Express — CRM e funil** |
+|---|---|
+| [![DevFlow — engenharia e automação](https://raw.githubusercontent.com/domgaga79/devflow-n8n/main/docs/screenshots/overview.png)](https://github.com/domgaga79/devflow-n8n) | [![Rede Express — CRM e funil](https://raw.githubusercontent.com/domgaga79/rede-express/main/docs/screenshots/crm-producao.webp)](https://github.com/domgaga79/rede-express) |
+
+| **Condominaria Express — painel administrativo** | **Comandaria Express — atendimento** |
+|---|---|
+| [![Condominaria Express — painel administrativo](https://raw.githubusercontent.com/domgaga79/condominaria/main/docs/screenshots/painel-administrativo.jpg)](https://github.com/domgaga79/condominaria) | [![Comandaria Express — atendimento](https://raw.githubusercontent.com/domgaga79/comandaria/main/docs/telas/atendimento-com-logo.png)](https://github.com/domgaga79/comandaria) |
+
+| **Bacuri PDV Offline — frente de caixa** | **Bacuri Agenda — calendário semanal** |
+|---|---|
+| [![Bacuri PDV Offline — frente de caixa](https://raw.githubusercontent.com/domgaga79/pdv-offline/main/assets/img/frente-de-caixa.png)](https://github.com/domgaga79/pdv-offline) | [![Bacuri Agenda — calendário semanal](https://raw.githubusercontent.com/domgaga79/agenda-app/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/agenda-app) |
 
 ---
 
