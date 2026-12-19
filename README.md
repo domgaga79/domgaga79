@@ -11,6 +11,7 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 ## Portfólio Bacuri Digital
 
 - [Catálogo de sistemas e projetos](https://github.com/domgaga79/bacuri-sistemas) — índice por categoria, com links para os repositórios e subdomínios.
+- [Engenharia de software e estudos](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia) — APIs, automação, arquiteturas modernas e projetos técnicos.
 - [Site institucional e portfólio](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site).
 
 ## Projetos principais
