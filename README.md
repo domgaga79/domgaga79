@@ -15,18 +15,23 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 
 ## Projetos principais
 
-Seleção de projetos próprios e soluções da **Bacuri Digital**, organizada para apresentar diferentes competências técnicas e contextos de negócio.
+Seis destaques técnicos que demonstram minha atuação em engenharia de software, automação, aplicações mobile, APIs REST, sistemas SaaS e plataformas corporativas.
 
 | Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
 |---|---|---|---|
-| **AgroSonar** | Descoberta de ofertas agrícolas por localização e cotação logística | Flutter, Dart, integração REST | [GitHub](https://github.com/domgaga79/agrosonar) · [Web](https://agrosonar.site) |
 | **DevFlow** | Análise automatizada de pull requests, avaliação de risco e políticas de engenharia | Angular, NestJS, Prisma, PostgreSQL, n8n, Docker | [GitHub](https://github.com/domgaga79/devflow-n8n) |
+| **AgroSonar** | Descoberta de ofertas agrícolas por localização e cotação logística | Flutter, Dart, integração REST | [GitHub](https://github.com/domgaga79/agrosonar) · [Web](https://agrosonar.site) |
 | **Rede Express** | CRM, orçamentos, vendas e gestão de operações de redes de proteção | PHP, MySQL/MariaDB, SaaS multitenant | [GitHub](https://github.com/domgaga79/rede-express) · [Apresentação](https://rede.bacuridigital.com/landing-page.php) |
 | **Condominaria Express** | Administração de condomínios e portal do morador | React, Vite, NestJS, Prisma | [GitHub](https://github.com/domgaga79/condominaria) · [Portal](https://condominaria.bacuridigital.com/portal) |
-| **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Site](https://sac.bacuridigital.com) |
-| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Sistema](https://asc.bacuridigital.com/sistema) |
 | **Order Management API** | Gestão transacional de pedidos e estoque, autenticação e autorização | Laravel, Sanctum, OpenAPI, testes e CI | [GitHub](https://github.com/domgaga79/order-management-api) |
 | **FlowDesk** | Plataforma de operações e gestão empresarial | Angular, ASP.NET Core, PostgreSQL, Docker, JWT/RBAC | [GitHub](https://github.com/domgaga79/flowdesk) |
+
+### Gestão imobiliária e regularização fundiária
+
+| Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
+|---|---|---|---|
+| **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Site](https://sac.bacuridigital.com) |
+| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Sistema](https://asc.bacuridigital.com/sistema) |
 
 ### Outras soluções em destaque
 
@@ -86,11 +91,11 @@ Minha experiência também inclui projetos desenvolvidos ao longo de diferentes 
 
 ### Backend
 
-`PHP` `Laravel` `C#` `.NET` `Python` `Java`
+`PHP` `Laravel` `C#` `.NET` `NestJS` `Python` `Java`
 
 ### Frontend
 
-`JavaScript` `React` `HTML5` `CSS3` `Bootstrap`
+`JavaScript` `TypeScript` `React` `Angular` `Flutter` `Dart` `HTML5` `CSS3` `Bootstrap`
 
 ### Bancos de dados
 
@@ -98,7 +103,7 @@ Minha experiência também inclui projetos desenvolvidos ao longo de diferentes 
 
 ### Engenharia de software
 
-`REST API` `MVC` `POO` `SOLID` `Git` `GitHub`
+`REST API` `MVC` `POO` `SOLID` `Git` `GitHub` `OpenAPI` `CI/CD`
 
 ### Infraestrutura
 
