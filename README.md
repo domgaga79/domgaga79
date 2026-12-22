@@ -10,6 +10,8 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 
 ## Portfólio Bacuri Digital
 
+[Explore 11 projetos da Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas#explore-os-projetos). Para começar sem cadastro, experimente o atendimento de um restaurante na Comandaria, consulte uma proposta na Orçamentaria ou abra o Portal do Morador na Condominaria.
+
 - [Catálogo de sistemas e projetos](https://github.com/domgaga79/bacuri-sistemas) — índice por categoria, com links para os repositórios e subdomínios.
 - [Engenharia de software e estudos](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia) — APIs, automação, arquiteturas modernas e projetos técnicos.
 - [Site institucional e portfólio](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site).
@@ -21,9 +23,9 @@ Seis destaques técnicos que demonstram minha atuação em engenharia de softwar
 | Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
 |---|---|---|---|
 | **DevFlow** | Análise automatizada de pull requests, avaliação de risco e políticas de engenharia | Angular, NestJS, Prisma, PostgreSQL, n8n, Docker | [GitHub](https://github.com/domgaga79/devflow-n8n) |
-| **AgroSonar** | Descoberta de ofertas agrícolas por localização e cotação logística | Flutter, Dart, integração REST | [GitHub](https://github.com/domgaga79/agrosonar) · [Web](https://agrosonar.site) |
-| **Rede Express** | CRM, orçamentos, vendas e gestão de operações de redes de proteção | PHP, MySQL/MariaDB, SaaS multitenant | [GitHub](https://github.com/domgaga79/rede-express) · [Apresentação](https://rede.bacuridigital.com/landing-page.php) |
-| **Condominaria Express** | Administração de condomínios e portal do morador | React, Vite, NestJS, Prisma | [GitHub](https://github.com/domgaga79/condominaria) · [Portal](https://condominaria.bacuridigital.com/portal) |
+| **AgroSonar** | Descoberta de ofertas agrícolas por localização e cotação logística | Flutter, Dart, integração REST | [GitHub](https://github.com/domgaga79/agrosonar) · [Apresentação interativa](https://agrosonar.bacuridigital.com/) · [Aplicativo](https://agrosonar.site) |
+| **Rede Express** | CRM, orçamentos, vendas e gestão de operações de redes de proteção | PHP, MySQL/MariaDB, SaaS multitenant | [GitHub](https://github.com/domgaga79/rede-express) · [Apresentação](https://rede.bacuridigital.com/) |
+| **Condominaria Express** | Administração de condomínios e portal do morador | React, Vite, NestJS, Prisma | [GitHub](https://github.com/domgaga79/condominaria) · [Demonstração](https://condominaria.bacuridigital.com/) |
 | **Order Management API** | Gestão transacional de pedidos e estoque, autenticação e autorização | Laravel, Sanctum, OpenAPI, testes e CI | [GitHub](https://github.com/domgaga79/order-management-api) |
 | **FlowDesk** | Plataforma de operações e gestão empresarial | Angular, ASP.NET Core, PostgreSQL, Docker, JWT/RBAC | [GitHub](https://github.com/domgaga79/flowdesk) |
 
@@ -33,17 +35,17 @@ Seis destaques técnicos que demonstram minha atuação em engenharia de softwar
 
 | Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
 |---|---|---|---|
-| **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Site](https://sac.bacuridigital.com) |
-| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Sistema](https://asc.bacuridigital.com/sistema) |
+| **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Login](https://sac.bacuridigital.com/) |
+| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Vitrine](https://asc.bacuridigital.com/) · [Sistema](https://asc.bacuridigital.com/sistema) |
 
 ### Outras soluções em destaque
 
 | Projeto | Aplicação | Acesso |
 |---|---|---|
-| **Comandaria Express** | Comandas, pedidos via QR Code, cozinha e caixa | [GitHub](https://github.com/domgaga79/comandaria) · [Site](https://comandaria.bacuridigital.com) |
-| **Orçamentaria Express — Mecânica** | Orçamentos, propostas em PDF e aprovação eletrônica para oficinas | [GitHub](https://github.com/domgaga79/mecanica) · [Apresentação](https://mecanica.bacuridigital.com/landing-page.php) |
-| **Bacuri Agenda** | Agendamento, clientes, serviços e histórico de atendimentos | [GitHub](https://github.com/domgaga79/agenda-app) · [Site](https://agenda.bacuridigital.com) |
-| **ChildCareTimeline** | Linha do tempo e distribuição do tempo de cuidados infantis | [GitHub](https://github.com/domgaga79/ChildCareTimeline) |
+| **Comandaria Express** | Comandas, pedidos via QR Code, cozinha e caixa | [GitHub](https://github.com/domgaga79/comandaria) · [Demonstração](https://comandaria.bacuridigital.com/) |
+| **Orçamentaria Express — Mecânica** | Orçamentos, propostas em PDF e aprovação eletrônica para oficinas | [GitHub](https://github.com/domgaga79/mecanica) · [Demonstração](https://mecanica.bacuridigital.com/) |
+| **Bacuri Agenda** | Agendamento, clientes, serviços e histórico de atendimentos | [GitHub](https://github.com/domgaga79/agenda-app) · [Login](https://agenda.bacuridigital.com/) |
+| **ChildCareTimeline** | Linha do tempo e distribuição do tempo de cuidados infantis | [GitHub](https://github.com/domgaga79/ChildCareTimeline) · [Abrir aplicativo](https://childcaretimeline.bacuridigital.com/) |
 | **Bacuri PDV Offline** | Frente de caixa, estoque, vendas e comprovantes | [GitHub](https://github.com/domgaga79/pdv-offline) · [Apresentação](https://pdv.bacuridigital.com) |
 | **Bacuri Labs** | Estudos, utilitários e projetos experimentais organizados em pastas | [GitHub](https://github.com/domgaga79/bacuri-labs) |
 
@@ -237,7 +239,7 @@ Sistema desenvolvido para apoiar processos de **gestão de oficinas e serviços 
 
 Jogo inspirado na famosa série, com personagens remodelados como lutadores utilizando Ludo.ai.
 
-🌐 https://bacuridigital.com/chaves
+[Abrir Chaves Fight](https://chaves.bacuridigital.com/) · [GitHub](https://github.com/domgaga79/chaves-fight)
 
 ---
 
