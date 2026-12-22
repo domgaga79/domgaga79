@@ -1,0 +1,50 @@
+name: Perfil e links do portfólio
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Conferir README, links e atalhos principais
+        shell: bash
+        run: |
+          python3 -I - <<'PY'
+          import re
+          from pathlib import Path
+          from urllib.parse import urlsplit, unquote
+
+          root = Path.cwd()
+          doc = Path('README.md').read_text(encoding='utf-8')
+          links = re.findall(r'\]\(([^)\n]*)\)', doc)
+          errors = []
+          for i, link in enumerate(links, 1):
+              url = urlsplit(link)
+              if not link or any(c.isspace() for c in link):
+                  errors.append(f'Link {i} vazio ou com espaços')
+              elif url.scheme or url.netloc:
+                  if url.scheme != 'https' or not url.hostname:
+                      errors.append(f'Link {i} sem endereço HTTPS válido')
+              elif url.path:
+                  path = (root / unquote(url.path)).resolve()
+                  if not path.is_relative_to(root) or not path.exists():
+                      errors.append(f'Link local {i} sem destino')
+
+          for target in ('https://github.com/domgaga79/bacuri-sistemas#explore-os-projetos',
+                         'https://bacuridigital.com', 'https://github.com/domgaga79/bacuridigital-site'):
+              if target not in links:
+                  errors.append(f'Atalho ausente: {target}')
+          if errors:
+              raise SystemExit('\n'.join(errors))
+          print(f'{len(links)} referências verificadas, sem consultas externas.')
+          PY
