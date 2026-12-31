@@ -16,6 +16,28 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 - [Engenharia de software e estudos](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia) — APIs, automação, arquiteturas modernas e projetos técnicos.
 - [Site institucional e portfólio](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site).
 
+### Sites e landing pages
+
+Projetos web publicados pela Bacuri Digital, com interfaces disponíveis para visita. As duas versões de Cotação e Construção correspondem a publicações distintas.
+
+| Projeto | Segmento |
+|---|---|
+| [Compre Bem no Paraguai](https://comprebemnoparaguai.shop/) | E-commerce |
+| [Terapia Life](https://terapialife.com.br/) | Saúde |
+| [DueValue](https://duevalue.com/) | Serviços financeiros |
+| [MegaMax Celulares](https://megamaxcelulares.shop/) | E-commerce |
+| [Morar na Itália](https://morarnaitalia.site/) | Imóveis |
+| [Vacation in Brazil](https://vacationinbrazil.cloud/) | Turismo |
+| [Viva no Paraguay](https://vivanoparaguay.com.br/site) | Imóveis |
+| [Living in Paraguay](https://livinginparaguay.online/) | Imóveis |
+| [Mandado de Segurança](https://mandadodeseguranca.com/) | Jurídico |
+| [Cotação e Construção — domínio próprio](https://cotacaoconstrucaocivil.online/) | Construção civil |
+| [Paulista — Argila Preta](https://argilapreta.bacuridigital.com/) | E-commerce |
+| [Cotação e Construção — Bacuri](https://cotacaoeconstrucao.bacuridigital.com/) | Construção civil |
+| [Prosoftware](https://prosoftware.bacuridigital.com/) | Tecnologia |
+
+[Galeria de interfaces e portfólio](https://github.com/domgaga79/bacuridigital-site#sites-e-landing-pages) · [Portfólio Bacuri Digital](https://bacuridigital.com/#portfolio).
+
 ## Projetos principais
 
 Seis destaques técnicos que demonstram minha atuação em engenharia de software, automação, aplicações mobile, APIs REST, sistemas SaaS e plataformas corporativas.
