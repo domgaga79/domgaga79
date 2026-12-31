@@ -18,7 +18,7 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 
 ### Sites e landing pages
 
-Projetos web publicados pela Bacuri Digital, com interfaces disponíveis para visita. As duas versões de Cotação e Construção correspondem a publicações distintas.
+Projetos web publicados pela Bacuri Digital, com interfaces disponíveis para visita.
 
 | Projeto | Segmento |
 |---|---|
@@ -31,7 +31,6 @@ Projetos web publicados pela Bacuri Digital, com interfaces disponíveis para vi
 | [Viva no Paraguay](https://vivanoparaguay.com.br/site) | Imóveis |
 | [Living in Paraguay](https://livinginparaguay.online/) | Imóveis |
 | [Mandado de Segurança](https://mandadodeseguranca.com/) | Jurídico |
-| [Cotação e Construção — domínio próprio](https://cotacaoconstrucaocivil.online/) | Construção civil |
 | [Paulista — Argila Preta](https://argilapreta.bacuridigital.com/) | E-commerce |
 | [Cotação e Construção — Bacuri](https://cotacaoeconstrucao.bacuridigital.com/) | Construção civil |
 | [Prosoftware](https://prosoftware.bacuridigital.com/) | Tecnologia |
