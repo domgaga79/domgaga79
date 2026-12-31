@@ -10,7 +10,7 @@ Minha trajetória profissional reúne **desenvolvimento de sistemas, tecnologia,
 
 ## Portfólio Bacuri Digital
 
-[Explore 11 projetos da Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas#explore-os-projetos). Para começar sem cadastro, experimente o atendimento de um restaurante na Comandaria, consulte uma proposta na Orçamentaria ou abra o Portal do Morador na Condominaria.
+[Explore 10 projetos da Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas#explore-os-projetos). Para começar sem cadastro, experimente o atendimento de um restaurante na Comandaria, consulte uma proposta na Orçamentaria ou abra o Portal do Morador na Condominaria.
 
 - [Catálogo de sistemas e projetos](https://github.com/domgaga79/bacuri-sistemas) — índice por categoria, com links para os repositórios e subdomínios.
 - [Engenharia de software e estudos](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia) — APIs, automação, arquiteturas modernas e projetos técnicos.
@@ -57,7 +57,6 @@ Seis destaques técnicos que demonstram minha atuação em engenharia de softwar
 | Projeto | O que resolve | Tecnologias e arquitetura | Acesso |
 |---|---|---|---|
 | **SAC Gestão Imobiliária** | CRM, catálogo imobiliário, Legaliza e isolamento de empresas | Laravel, PHP, MySQL/MariaDB, multitenancy | [GitHub](https://github.com/domgaga79/sac-gestao-imobiliaria) · [Login](https://sac.bacuridigital.com/) |
-| **ASC – Gestão Imobiliária** | Gestão de imóveis, corretores, oportunidades comerciais e regularização fundiária | Laravel, Blade, MySQL/MariaDB | [GitHub](https://github.com/domgaga79/asc-gestao-imobiliaria) · [Vitrine](https://asc.bacuridigital.com/) · [Sistema](https://asc.bacuridigital.com/sistema) |
 
 ### Outras soluções em destaque
 
@@ -84,7 +83,7 @@ O portfólio inclui verificações automatizadas com GitHub Actions, desde sinta
 | [Condominaria Express](https://github.com/domgaga79/condominaria/actions/runs/50428067979) | Build API e portal, Prisma e ESLint |
 | [Bacuri Agenda](https://github.com/domgaga79/agenda-app/actions/runs/50427362056) | 154 testes PHPUnit, 1.247 assertions |
 | [Rede Express](https://github.com/domgaga79/rede-express/actions/runs/50427081987) | Lint e cinco testes isolados |
-| [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50426102839) · [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899) | Testes HTTP, banco de teste e pacote cPanel |
+| [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899) | Testes HTTP, banco de teste e pacote cPanel |
 | [NestJS Backend](https://github.com/domgaga79/nestJS-backend/actions/runs/50428142138) | 8 suítes, 9 testes Jest, build e Prisma |
 
 [Inventário de qualidade e evidências de CI](https://github.com/domgaga79/bacuri-sistemas/blob/main/engenharia/QUALIDADE.md) — 46 repositórios públicos analisados com workflows versionados, incluindo a automação deste perfil. O escopo varia conforme o projeto; aprovação no CI não substitui a homologação funcional.
@@ -117,9 +116,9 @@ Capturas de interfaces em ambientes demonstrativos, já documentadas nos reposit
 |---|---|
 | [![Academia Express — relatórios](https://raw.githubusercontent.com/domgaga79/academia-express/main/docs/screenshots/relatorios.jpg)](https://github.com/domgaga79/academia-express#telas-do-sistema) | [![Salonaria — agenda](https://raw.githubusercontent.com/domgaga79/salonaria/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/salonaria#telas-do-sistema) |
 
-| **ASC — etapas do Legaliza** | **SAC — etapas do Legaliza** |
-|---|---|
-| [![ASC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/asc-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/asc-gestao-imobiliaria#capturas-de-tela) | [![SAC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/sac-gestao-imobiliaria#capturas-de-tela) |
+| **SAC — etapas do Legaliza** |
+|---|
+| [![SAC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/sac-gestao-imobiliaria#capturas-de-tela) |
 
 [Mais capturas de engenharia](https://github.com/domgaga79/bacuri-sistemas/tree/main/engenharia#galeria-técnica) · [Galeria de sistemas](https://github.com/domgaga79/bacuri-sistemas/tree/main/sistemas#galeria-de-sistemas)
 
